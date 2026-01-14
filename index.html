@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Event Horizon</h1>
+        <p>Manage and Explore Upcoming Events</p>
+    </header>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <input type="text" id="searchInput" placeholder="Search events by name or date...">
+    </section>
+
+    <!-- Event Form -->
+    <section class="form-section">
+        <h2>Add New Event</h2>
+        <form id="eventForm">
+            <input type="text" id="eventName" placeholder="Event Name">
+            <input type="date" id="eventDate">
+            <textarea id="eventDescription" placeholder="Event Description"></textarea>
+            <button type="submit">Add Event</button>
+            <p class="warning" id="warningMsg"></p>
+        </form>
+    </section>
+
+    <!-- Event List -->
+    <section class="events-section">
+        <h2>Event List</h2>
+        <div id="eventList" class="event-list"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> | Developed by Ilsa Malik</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
